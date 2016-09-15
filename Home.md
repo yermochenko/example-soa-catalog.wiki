@@ -7,4 +7,4 @@
 * [редактор новостной ленты](Роль-«Редактор-новостной-ленты»)
 * [администратор](Роль-«Администратор»)
 
-![Диаграмма вариантов использования с иерархией актёров](../blob/master/documentation/actors-use-case-diagram.png?raw=true)
+![Диаграмма вариантов использования с иерархией актёров](https://raw.githubusercontent.com/yermochenko/example-soa-catalog/master/documentation/actors-use-case-diagram.png)
