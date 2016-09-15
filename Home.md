@@ -8,3 +8,5 @@
 * [администратор](Роль-«Администратор»)
 
 ![Диаграмма вариантов использования с иерархией актёров](https://raw.githubusercontent.com/yermochenko/example-soa-catalog/master/documentation/actors-use-case-diagram.png)
+
+## [Пользовательские требования](Пользовательские-требования)
