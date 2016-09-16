@@ -11,7 +11,7 @@
 * [редактор новостной ленты](Роль-«Редактор-новостной-ленты»)
 * [администратор](Роль-«Администратор»)
 
-![Диаграмма вариантов использования с иерархией ролей](https://raw.githubusercontent.com/yermochenko/example-soa-catalog/master/documentation/actors-use-case-diagram.png)
+![Диаграмма вариантов использования с иерархией ролей](https://raw.githubusercontent.com/yermochenko/example-soa-catalog/master/documentation/use_case_diagram_-_actors.png)
 
 Диаграмма вариантов использования с иерархией ролей
 
